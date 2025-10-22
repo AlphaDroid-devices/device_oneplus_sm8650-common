@@ -530,7 +530,7 @@ PRODUCT_PACKAGES += \
     firmware_wlanmdsp.otaupdate_symlink
 
 # V4A
-$(call inherit-product, packages/apps/ViPER4AndroidFX/config.mk)
+#$(call inherit-product, packages/apps/ViPER4AndroidFX/config.mk)
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/oneplus/sm8650-common/sm8650-common-vendor.mk)
